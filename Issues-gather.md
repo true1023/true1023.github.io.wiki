@@ -1,7 +1,4 @@
-Welcome to the true1023.github.io wiki!
-
-Here are the issues gather:
- 1. Q: jekyll 目前支持 _post 目录下多级目录和中文路径，但本地预览时，如果markdown文件名是中文的，会导致无法无法访问。
+ 1. Q: **jekyll 目前支持 _post 目录下多级目录和中文路径，但本地预览时，如果markdown文件名是中文的，会导致无法无法访问。**
 
     A: 修改安装目录\Ruby22-x64\lib\ruby\2.2.0\webrick\httpservlet下的filehandler.rb文件，建议先备份。
        找到下列两处，添加一句（ + 的一行为添加部分）
